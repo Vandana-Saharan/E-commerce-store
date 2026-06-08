@@ -72,7 +72,7 @@ const sampleProducts = [
   },
   {
     name: 'Premium Leather Wallet',
-    image: 'https://images.unsplash.com/photo-1627124118304-4444c5b35be2?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1590247813693-5541d1c609fd?w=500&q=80',
     description: 'Bi-fold genuine leather wallet with RFID blocking technology and multiple card slots.',
     category: 'Accessories',
     price: 34.99,
@@ -80,7 +80,7 @@ const sampleProducts = [
   },
   {
     name: 'Felt Desk Pad Mat',
-    image: 'https://images.unsplash.com/photo-1632292224971-0d45778bd364?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=500&q=80',
     description: 'Large premium wool felt desk organizer pad, perfect for keyboard and mouse tracking protection.',
     category: 'Office',
     price: 19.99,
